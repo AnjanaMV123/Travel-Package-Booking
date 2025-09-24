@@ -1,0 +1,121 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>TRAVELER - Free Travel Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Free HTML Templates" name="keywords">
+    <meta content="Free HTML Templates" name="description">
+
+    <!-- Favicon -->
+    <link href="{% static 'img/favicon.ico' %}" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="{% static 'css/style.css' %}" rel="stylesheet">
+</head>
+<body>
+     <!-- Navbar Start -->
+     <!--<div class="container-fluid position-relative nav-bar p-0">
+        <div class="container-lg position-relative p-0 px-lg-3" style="z-index: 9;">
+            <nav class="navbar navbar-expand-lg bg-light navbar-light shadow-lg py-3 py-lg-0 pl-3 pl-lg-5">
+                <a href="" class="navbar-brand">
+                    <h1 class="m-0 text-primary"><span class="text-dark">TRAVEL</span>ER</h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between px-3" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto py-0">
+                        <a href="advclient" class="nav-item nav-link active">Client</a>
+                        <a href="advbook" class="nav-item nav-link">Booked</a>
+                        <a href="add" class="nav-item nav-link">Add Package</a>
+                        <a href="dest" class="nav-item nav-link">DESTINATIONS</a>
+                
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>-->
+    <!--Navbar End-->
+
+    <div class="container-fluid position-relative nav-bar p-0">
+        <div class="container-lg position-relative p-0 px-lg-3" style="z-index: 9;">
+            <nav class="navbar navbar-expand-lg bg-light navbar-light shadow-lg py-3 py-lg-0 pl-3 pl-lg-5">
+                <a href="" class="navbar-brand">
+                    <h1 class="m-0 text-primary"><span class="text-dark">TRAVEL</span>ER</h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between px-3" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto py-0">
+                        <a href="index" class="nav-item nav-link active">Home</a>
+                        <a href="about" class="nav-item nav-link">About</a>
+                        <a href="service" class="nav-item nav-link">Services</a>
+						
+                        <a href="package" class="nav-item nav-link">Tour Packages</a>
+                       
+                        <a href="editcli" class="nav-item nav-link">Edit</a>
+                        <a href="newdest" class="nav-item nav-link">new</a>
+                        <!-- <div class="nav-item dropdown">
+                            <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">Pages</a>
+                            <div class="dropdown-menu border-0 rounded-0 m-0">
+                                <a href="blog.html" class="dropdown-item">Blog Grid</a>
+                                <a href="single.html" class="dropdown-item">Blog Detail</a>
+                                <a href="destination.html" class="dropdown-item">Destination</a>
+                                <a href="guide.html" class="dropdown-item">Travel Guides</a>
+                                <a href="testimonial" class="dropdown-item">Testimonial</a>
+                            </div>
+                        </div> -->
+                        <a href="contact" class="nav-item nav-link">Contact</a>
+
+                        <a href="lout" class="nav-item nav-link">Logout</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+    <!-- <div>
+    {% for i in  new %}
+    <div style="background-color: aquamarine;"><h1>{{i.name}}</h1></div>
+    <img  class="flex-shrink-0 img-fluid rounded" src="{{i.image.url}}" alt="abc" style="width: 500px; height:300px">
+    <div style="background-color: darksalmon;">
+        <h4>2 person</h4>
+   
+    <h4>price:{{i.price}} </h4>
+    
+    <h4>Duration:5 days</h4>
+    <p style="color: black;">{{i.description}} </p><br>
+    <a href="book" class="btn btn-danger">BOOK NOW</a>
+    {% endfor %}
+    
+</div>
+</div> -->
+
+
+
+
+<h1>New Packages</h1>
+    <ul>
+        {% for package in packages %}
+        <li>{{ package.name }} - {{ package.description }}
+            {{package.image}}-{{package.price}}
+        </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
